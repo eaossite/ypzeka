@@ -1,0 +1,44 @@
+{% extends 'theme/base.html' %}
+
+{% block title %}Ana Sayfa - Diyetisyen Platformu{% endblock %}
+
+{% block content %}
+<div class="text-center">
+    <h1 class="text-4xl md:text-5xl font-extrabold text-gray-800 mb-4">
+        Sağlıklı Yaşama İlk Adımınızı Atın
+    </h1>
+    <p class="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
+        Profesyonel diyetisyenlerimizle hedeflerinize ulaşın, ilerlemenizi takip edin ve sağlıklı beslenme alışkanlıkları kazanın.
+    </p>
+    <div class="space-x-4">
+        <a href="#" class="bg-green-500 text-white font-bold py-3 px-6 rounded-lg hover:bg-green-600 transition duration-300 ease-in-out">
+            Hemen Başla
+        </a>
+        <a href="#" class="bg-gray-200 text-gray-800 font-bold py-3 px-6 rounded-lg hover:bg-gray-300 transition duration-300 ease-in-out">
+            Daha Fazla Bilgi
+        </a>
+    </div>
+</div>
+
+<!-- Özellikler Bölümü -->
+<div class="mt-20">
+    <h2 class="text-3xl font-bold text-center text-gray-800 mb-10">Platformumuzun Özellikleri</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+        <!-- Özellik 1 -->
+        <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+            <h3 class="text-xl font-semibold text-gray-700 mb-2">Kişiye Özel Diyet Planları</h3>
+            <p class="text-gray-600">Diyetisyeniniz tarafından size özel olarak hazırlanan beslenme programlarına kolayca erişin.</p>
+        </div>
+        <!-- Özellik 2 -->
+        <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+            <h3 class="text-xl font-semibold text-gray-700 mb-2">İlerleme Takibi</h3>
+            <p class="text-gray-600">Kilo ve ölçüm bilgilerinizi kaydederek gelişiminizi grafikler üzerinden takip edin.</p>
+        </div>
+        <!-- Özellik 3 -->
+        <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+            <h3 class="text-xl font-semibold text-gray-700 mb-2">Doğrudan İletişim</h3>
+            <p class="text-gray-600">Mesajlaşma özelliği sayesinde diyetisyeninizle sürekli iletişimde kalın, sorularınızı anında sorun.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

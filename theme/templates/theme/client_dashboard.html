@@ -1,0 +1,45 @@
+{% extends 'theme/base.html' %}
+
+{% block title %}Kontrol Panelim - Danışan{% endblock %}
+
+{% block content %}
+<div class="container mx-auto px-4">
+    <h1 class="text-3xl font-bold text-gray-800 mb-6">Danışan Kontrol Paneli</h1>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Sol Menü/Profil Alanı -->
+        <div class="md:col-span-1">
+            <div class="bg-white p-6 rounded-lg shadow-lg">
+                <h2 class="text-xl font-semibold mb-4">Hoş Geldiniz, [Danışan Adı]</h2>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-green-600 hover:underline">Diyet Planım</a></li>
+                    <li><a href="#" class="text-green-600 hover:underline">İlerlemem</a></li>
+                    <li><a href="#" class="text-green-600 hover:underline">Diyetisyenimle Mesajlaş</a></li>
+                    <li><a href="#" class="text-green-600 hover:underline">Profilim</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Ana İçerik Alanı -->
+        <div class="md:col-span-2">
+            <div class="bg-white p-6 rounded-lg shadow-lg mb-6">
+                <h2 class="text-xl font-semibold mb-4">Bugünkü Diyet Planı</h2>
+                <p class="text-gray-600">Burada bugünkü öğünleriniz ve yemeniz gerekenler listelenecektir.</p>
+                <!-- Örnek Öğün -->
+                <div class="mt-4 border-t pt-4">
+                    <p class="font-semibold">Kahvaltı</p>
+                    <p class="text-sm text-gray-500">- 1 adet haşlanmış yumurta, 1 dilim peynir.</p>
+                </div>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-lg">
+                <h2 class="text-xl font-semibold mb-4">Kilo Takip Grafiği</h2>
+                <p class="text-gray-600">Burada kilo ilerlemenizi gösteren bir grafik yer alacaktır.</p>
+                <!-- Grafik için yer tutucu -->
+                <div class="mt-4 h-48 bg-gray-200 rounded flex items-center justify-center">
+                    <span class="text-gray-500">Grafik Alanı</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -17,7 +17,14 @@ Including another URLconf
 
 from django.contrib import admin
 from django.urls import path
+from core import views as core_views
 
 urlpatterns = [
     path("admin/", admin.site.urls),
+    path("", core_views.index, name="home"),
+    path("login/", core_views.login_view, name="login"),
+    path("register/", core_views.register, name="register"),
+    path("dashboard/", core_views.dashboard, name="dashboard"),
+    path("dashboard/dietitian/", core_views.dietitian_dashboard, name="dietitian_dashboard"),
+    path("dashboard/client/", core_views.client_dashboard, name="client_dashboard"),
 ]
